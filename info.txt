@@ -1,0 +1,7 @@
+
+.venv\Scripts\activate
+pip install -r requirements.txt
+
+
+
+python src/predict.py --fixtures_csv data/fixtures/next_round.csv --out_csv predictions/preds.csv
